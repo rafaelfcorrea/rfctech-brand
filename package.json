@@ -1,11 +1,16 @@
 {
   "name": "rfctech-brand",
   "version": "1.0.0",
-  "description": "RFC Tech colors, grid and logo mark shared by the site and the apps",
+  "description": "RFC Tech colors, theme, grid and logo mark shared by the site and the apps",
   "license": "UNLICENSED",
-  "files": ["brand.css", "monogram.svg"],
+  "files": [
+    "brand.css",
+    "theme.css",
+    "monogram.svg"
+  ],
   "exports": {
     "./brand.css": "./brand.css",
+    "./theme.css": "./theme.css",
     "./monogram.svg": "./monogram.svg"
   }
 }
